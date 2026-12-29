@@ -1,0 +1,12 @@
+dist/
+node_modules/
+.local-build/
+.qa/
+.env
+.env.*
+*.zab
+*.zpk
+*.zip
+*.log
+.DS_Store
+Thumbs.db

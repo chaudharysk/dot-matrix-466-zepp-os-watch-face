@@ -1,0 +1,65 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 1145047,
+    "appName": "Dot Matrix 466",
+    "appType": "watchface",
+    "version": {
+      "code": 2,
+      "name": "1.0.1"
+    },
+    "icon": "icon.png",
+    "vender": "chaudharysk",
+    "description": "A monochrome dot-matrix clock with a red seconds marker, date, daily steps and battery percentage."
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "2.0.0",
+      "target": "4.2.0",
+      "minVersion": "2.0.0"
+    }
+  },
+  "targets": {
+    "466x466-amazfit-active-3-premium": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 1,
+          "hightCost": 0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Cologne",
+          "deviceSource": 10944768,
+          "chip": "ZPS"
+        },
+        {
+          "name": "CologneWN",
+          "deviceSource": 10944769,
+          "chip": "ZPS"
+        },
+        {
+          "name": "CologneW",
+          "deviceSource": 10944771,
+          "chip": "ZPS"
+        },
+        {
+          "name": "CologneSW",
+          "deviceSource": 10948867,
+          "chip": "ZPS"
+        }
+      ],
+      "designWidth": 466
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Dot Matrix 466"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
