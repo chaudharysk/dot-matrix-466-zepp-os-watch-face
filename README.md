@@ -1,14 +1,16 @@
-# Dot Matrix 466
+# Dot Matrix 466 — Watch face for Zepp OS
 
-Amazfit Active 3 Premium · Zepp OS 5.0 · 466 × 466 round display · App ID `1145047`
+Dot Matrix 466 is an independent digital watch face for the **Amazfit Active 3 Premium** running **Zepp OS 5.0**. It pairs a white dot-matrix clock on black with a red seconds marker, daily steps, date and battery level.
 
-An independent watch face for the Active 3 Premium. The device and platform names identify compatibility. This project has no affiliation with or endorsement from the manufacturers.
+466 × 466 round display · 12/24-hour clock · Always-on display · App ID `1145047`
 
 ![Active face with white dot-matrix numerals, a red weekday badge and red seconds marker](preview/active.png)
 
 [12-hour example with full-width readings](preview/12-hour.png) · [Always-on example](preview/always-on.png)
 
-The red dot tracks the seconds. The date uses English weekday and month names. The time follows the watch's 12/24-hour preference. Daily steps appear under the footprints, and the battery gauge and percentage share the same watch reading. The always-on view keeps just the clock and uses smaller, dimmer dots.
+The clock follows the watch's time format. Weekday and month names appear in English. The always-on view keeps just the clock and uses smaller, dimmer dots.
+
+The device and platform names identify compatibility. This project has no affiliation with or endorsement from the manufacturers.
 
 ## Build locally
 
